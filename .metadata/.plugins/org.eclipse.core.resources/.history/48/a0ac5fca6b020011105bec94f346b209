@@ -1,0 +1,14 @@
+package p1;
+
+import java.util.Scanner;
+
+public class thamil {
+
+	public static void main(String[] args) {
+		Scanner maruthu=new Scanner(System.in);
+		
+		int a=maruthu.nextInt(); 
+		System.out.println("your number is : "+a+" Enter by Thamil");
+	}
+
+}

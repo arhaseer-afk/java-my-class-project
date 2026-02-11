@@ -1,0 +1,41 @@
+package activity1;
+
+import java.util.Scanner;
+
+public class switch1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		int day=4;
+		switch(day){
+		case1:
+			System.out.println("monday");
+			break
+			case2:
+				System.out.println("tuesday");
+				break
+				case3:
+					System.out.println("wednesday");
+					break
+					case1:
+						System.out.println("thursday");
+						break
+						case1:
+							System.out.println("friday");
+							break
+							case1:
+								System.out.println("saturday");
+								break
+								case1:
+									System.out.println("sunday");
+									break
+									default:
+										System.out.println("Invalid day");
+										
+			
+		}
+
+	}
+
+}

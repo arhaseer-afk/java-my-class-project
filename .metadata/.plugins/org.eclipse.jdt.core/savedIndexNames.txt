@@ -1,0 +1,7 @@
+INDEX VERSION 1.134+C:\Users\Windows 10 Pro\eclipse-workspace\.metadata\.plugins\org.eclipse.jdt.core
+3785753399.index
+88605560.index
+3825628938.index
+1865797976.index
+1232369046.index
+1086958899.index

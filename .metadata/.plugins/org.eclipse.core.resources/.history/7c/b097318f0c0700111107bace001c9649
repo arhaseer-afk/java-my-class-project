@@ -1,0 +1,20 @@
+package activity1;
+
+import java.util.Scanner;
+
+public class switch1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		int day=4;
+		switch(day){
+		case1:
+			System.out.println("monday")
+			break
+			
+		}
+
+	}
+
+}
